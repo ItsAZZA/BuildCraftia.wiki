@@ -1,5 +1,5 @@
 # Potion Menu & Command
-The custom potion menu and commands adds the possiblity for infinite potions. They are re-applied even if the player dies or tries to get rid of the potions otherwise.
+The custom potion menu and commands adds the possiblity for infinite potions. They are re-applied even if the player dies or tries to get rid of the potions otherwise. Effects can be applied with either a handy menu or via a command.
 
 ## Commands
 Commands that can be used with this feature.
