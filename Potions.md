@@ -1,5 +1,5 @@
 # Potion Menu & Command
-The custom potion menu and commands adds the possiblity for infinite potions. They are reapplied even if the player dies or tries to get rid of the potions otherwise.
+The custom potion menu and commands adds the possiblity for infinite potions. They are re-applied even if the player dies or tries to get rid of the potions otherwise.
 
 ## Commands
 Commands that can be used with this feature.
@@ -9,7 +9,6 @@ Commands that can be used with this feature.
 * `/effect remove <player> <effect>` : Remove a potion effect from player
 * `/effect clear <player>` : Clears all effects player has
 * `/cancel` : Removes all potion effects player has applied themselves
-
 
 **Possible effects:** absorption, blindness, conduitpower, confusion, damageresistance, dolphinsgrace, haste, fireresistance, glowing, healthboost, hunger, strength, invisibility, jump, levitation, miningfatique, nightvision, poison, regeneration, saturation, slowness, slowfalling, speed, waterbreathing, weakness, wither
 
