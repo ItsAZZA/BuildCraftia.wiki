@@ -13,3 +13,15 @@ Commands that can be used with this feature.
 **Possible effects:** absorption, blindness, conduitpower, confusion, damageresistance, dolphinsgrace, haste, fireresistance, glowing, healthboost, hunger, strength, invisibility, jump, levitation, miningfatique, nightvision, poison, regeneration, saturation, slowness, slowfalling, speed, waterbreathing, weakness, wither
 
 Duration takes time in seconds and power can be a value between 1 and 127. If no value is passed, they both default to a value of 1.
+
+![Potion Menu](https://i.imgur.com/NoaeBEl.png)
+
+# Leather Armor Dyer
+The leather armor dyer does what it says on title. It lets you easily dye your leather armor with hexadecimal color codes.
+
+## Commands
+* `/dye [color]` : Dyes the leather armor with the given color code
+
+Possible values for `color` are either six or three character hexadecimal color codes (e.g. fff or 020202). We suggest using something like Adobe Color Wheel for these color codes ([https://color.adobe.com](https://color.adobe.com)). If no value is passed for `color`, the plugin opens a menu with pre-defined colors for armor. When player clicks on a color, they are given a full set of armor.
+
+![Leather Armor Dyer](https://i.imgur.com/3dWRNd9.png)
