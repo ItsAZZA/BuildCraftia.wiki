@@ -21,7 +21,8 @@ The leather armor dyer does what it says on title. It lets you easily dye your l
 
 ## Commands
 * `/dye [color]` : Dyes the leather armor with the given color code
+* `/dye giveall <color>` : Gives you a full set of dyed leather armor with given color
 
-Possible values for `color` are either six or three character hexadecimal color codes (e.g. fff or 020202). We suggest using something like Adobe Color Wheel for these color codes ([https://color.adobe.com](https://color.adobe.com)). If no value is passed for `color`, the plugin opens a menu with pre-defined colors for armor. When player clicks on a color, they are given a full set of armor.
+Possible values for `color` is a six character hexadecimal color code (e.g. 020202). We suggest using something like Adobe Color Wheel for these color codes ([https://color.adobe.com](https://color.adobe.com)). If no value is passed for `color`, the plugin opens a menu with pre-defined colors for armor. When player clicks on a color, they are given a full set of armor.
 
 ![Leather Armor Dyer](https://i.imgur.com/3dWRNd9.png)
