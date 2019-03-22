@@ -6,7 +6,8 @@ Once entering the Survival server, you are put in our spawn world. Here you can 
 Once you've had enough of spawn, you can start playing with `/play`. This takes you to a random semi-unpopulated location on the server. It's advised to get some basic items here and then move outwards in the map.
 
 ## Useful Commands
-* `/sethome <name>, /home <name>`: Lets you set a home at your current location and later teleport to there
+* `/sethome <name>`: Set a home at your current location
+* `/home <name>`: Teleport to a saved home
 * `/spawn`: Teleport to spawn
 * `/market`: Teleport to the playermarket
 * `/balance`: Check your balance
