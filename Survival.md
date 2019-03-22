@@ -14,9 +14,18 @@ Once you've had enough of spawn, you can start playing with `/play`. This takes 
 * `/vote`: Open the vote menu
 
 ## Claiming
-Survival builds are protected by claims. Your first claim is created when you place your first chest. You use a `golden shovel` to edit claims. You gain claim blocks which are required when claiming more land. When starting, you get `100 blocks` per hour of gameplay. This means if you're AFK you won't accrue any claimblocks.
+Survival builds are protected by claims. Your first claim is created when you place your first chest. You use a `golden shovel` to edit claims.
 
-When you accumulate 500 `Reputation`, the maximum amount of blocks you can claim is raised to 100,00.
+You gain claim blocks which are required when claiming more land. You start with 100 claim blocks and you get `100 blocks` per hour of gameplay. This means if you're AFK you won't accrue any claimblocks. When you accumulate 500 `Reputation`, the maximum amount of blocks you can claim is raised to 100,00.
+
+### Adding and trusting
+You can add certain permissions to players or trust them with build permissions. To remove any permissions, you use `/untrust`
+
+* `/trust`: Gives player access to build in the claim
+* `/untrust`: Untrust a player
+* `/containertrust <player>`: Gives player access to containers (e.g. chests) and animals
+* `/accesstrust <player>`: Gives players access to buttons and levers
+* `/permissiontrust <player>`: Lets player manage permissions
 
 ## Getting Money
 There are probably as many ways getting money as there are different players. Most common way to start is to sell items you've gathered to the admin shops located at `/market`
