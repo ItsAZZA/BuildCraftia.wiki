@@ -15,11 +15,7 @@ Once you've had enough of spawn, you can start playing with `/play`. This takes 
 ## Claiming
 Survival builds are protected by claims. Your first claim is created when you place your first chest. You use a `golden shovel` to edit claims. You gain claim blocks which are required when claiming more land. When starting, you get `100 blocks` per hour of gameplay. This means if you're AFK you won't accrue any claimblocks.
 
-When you accumulate enough `Reputation` you get access to faster claim block accruing and your maximum amount is raised.
-* `150 Reputation`: 10% faster claim block accrue
-* `500 Reputation`: Claim up to 100,000 blocks
-* `600 Reputation`: 15% faster claim block accrue
-
+When you accumulate 500 `Reputation`, the maximum amount of blocks you can claim is raised to 100,00.
 
 ## Getting Money
 There are probably as many ways getting money as there are different players. Most common way to start is to sell items you've gathered to the admin shops located at `/market`
