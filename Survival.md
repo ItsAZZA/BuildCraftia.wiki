@@ -18,6 +18,8 @@ Survival builds are protected by claims. Your first claim is created when you pl
 
 You gain claim blocks which are required when claiming more land. You start with 100 claim blocks and you get `100 blocks` per hour of gameplay. This means if you're AFK you won't accrue any claimblocks. When you accumulate 500 `Reputation`, the maximum amount of blocks you can claim is raised to 100,00.
 
+If you're playing in a team, it's suggested that one player manages the claim to make it easier to handle overall. You can give claim blocks to other players with `/giveclaimblocks <player> <amount>` or `/gcb <player> <amount>`
+
 ### Adding and trusting
 You can add certain permissions to players or trust them with build permissions. To remove any permissions, you use `/untrust`
 
