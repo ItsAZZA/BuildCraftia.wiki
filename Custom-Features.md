@@ -9,8 +9,8 @@ This Wiki will run you through some of the custom features that exist in BuildCr
 # Potion Menu & Command
 The custom potion menu and commands adds the possiblity for infinite potions. They are re-applied even if the player dies or tries to get rid of the potions otherwise. Effects can be applied with either a handy menu or via a command.
 
-**Available in**: `Creative, Realms`
-**Requirements**: `None`
+* **Available in**: Creative, Realms
+* **Requirements**: Effect commands are only available in Realms for Realm owners
 
 ## Commands
 Commands that can be used with this feature.
@@ -25,15 +25,25 @@ Commands that can be used with this feature.
 
 Duration takes time in seconds and power can be a value between 1 and 127. If no value is passed, they both default to a value of 1.
 
+## Menu
+The first section lets you select the potion effect you want to use by clicking it.
+
 ![Potion Menu](https://i.imgur.com/NoaeBEl.png)
+
+Once you have selected the potion, you can set its properties.
+* **Beacon**: Change potion power. Some potions have limitations or no power options at all.
+* **Clock**: Change the potion duration. There are some set values and the infinite option.
+* **Brewing Stand**: Give yourself the effect with the set properties
+
+![Potion Set](https://i.imgur.com/RxlqU5q.png)
 
 ***
 
 # Leather Armor Dyer
 The leather armor dyer does what it says on title. It lets you easily dye your leather armor with hexadecimal color codes.
 
-**Available in**: `Creative, Survival, Realms`
-**Requirements**: `Survival: 100 Reputation, others: none`
+* **Available in**: Creative, Survival, Realms
+* **Requirements**: Survival: 100 Reputation, no requirements in other servers
 
 ## Commands
 * `/dye [color]` : Dyes the leather armor with the given color code
