@@ -1,5 +1,7 @@
 ## Contents
 * [Custom Features](https://github.com/ItsAZZA/BuildCraftia/wiki/Custom-Features)
+  * [Potion Menu](https://github.com/ItsAZZA/BuildCraftia/wiki/Custom-Features#potion-menu--command)
+  * [Leather Armor Dyer](https://github.com/ItsAZZA/BuildCraftia/wiki/Custom-Features#leather-armor-dyer)
 * [Reputation](https://github.com/ItsAZZA/BuildCraftia/wiki/Reputation)
 ### Realms
 * WorldGuard
