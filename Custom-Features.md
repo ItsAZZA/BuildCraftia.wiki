@@ -52,3 +52,12 @@ The leather armor dyer does what it says on title. It lets you easily dye your l
 Possible values for `color` is a six character hexadecimal color code (e.g. 020202). We suggest using something like Adobe Color Wheel for these color codes ([https://color.adobe.com](https://color.adobe.com)). If no value is passed for `color`, the plugin opens a menu with pre-defined colors for armor. When player clicks on a color, they are given a full set of armor.
 
 ![Leather Armor Dyer](https://i.imgur.com/3dWRNd9.png)
+
+***
+
+# NoteBlockTuner
+NoteBlockTuner lets you easily change the notes on noteblocks. You can access the handy menu with shift+right-click. The menu will show you all possible notes. To select one, you click it once to select and a second time to apply it. The menu also plays the note with the correct sound.
+
+* **Available in**: Creative, Survival, Realms
+
+![NoteBlockTuner](https://i.imgur.com/6SDMdmN.png)
