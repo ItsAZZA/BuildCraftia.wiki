@@ -4,6 +4,7 @@ This Wiki will run you through some of the custom features that exist in BuildCr
 * [Potion Menu & Command](https://github.com/ItsAZZA/BuildCraftia/wiki/Custom-Features/#potion-menu--command)
 * [Leather Armor Dyer](https://github.com/ItsAZZA/BuildCraftia/wiki/Custom-Features/#leather-armor-dyer)
 * [NoteBlockTuner](https://github.com/ItsAZZA/BuildCraftia/wiki/Custom-Features#noteblocktuner)
+* [What To Build](https://github.com/ItsAZZA/BuildCraftia/wiki/Custom-Features#what-to-build)
 
 ***
 
@@ -62,3 +63,18 @@ NoteBlockTuner lets you easily change the notes on noteblocks. You can access th
 * **Available in**: Creative, Survival, Realms
 
 ![NoteBlockTuner](https://i.imgur.com/6SDMdmN.png)
+
+***
+
+# What To Build?
+A handy feature when you're scratching your head trying to figure out what to build next.
+
+* **Available in**: Creative, Survival, Realms
+* **Requirements**: None
+
+## Commands
+* `/whattobuild [category] [easy|medium|hard]` : Gives you a suggestion on what to build (on selected category and difficulty level)
+
+**Possible values for category:** `Desert, Roman, Medieval, Fantasy, Apocalyptic, Steampunk, Modern, Futuristic, Military, Asian, Pop Culture, Terrain, Organics, Redstone, Pixel Art, Random`
+
+![WhatToBuild](https://i.imgur.com/0sKUPc9.png)
