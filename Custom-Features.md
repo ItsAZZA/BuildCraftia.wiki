@@ -3,6 +3,7 @@ This Wiki will run you through some of the custom features that exist in BuildCr
 # Contents
 * [Potion Menu & Command](https://github.com/ItsAZZA/BuildCraftia/wiki/Custom-Features/#potion-menu--command)
 * [Leather Armor Dyer](https://github.com/ItsAZZA/BuildCraftia/wiki/Custom-Features/#leather-armor-dyer)
+* [NoteBlockTuner](https://github.com/ItsAZZA/BuildCraftia/wiki/Custom-Features#noteblocktuner)
 
 ***
 
