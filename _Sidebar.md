@@ -6,7 +6,7 @@
   * [What To Build](https://github.com/ItsAZZA/BuildCraftia/wiki/Custom-Features#what-to-build)
 * [Reputation](https://github.com/ItsAZZA/BuildCraftia/wiki/Reputation)
 ### Realms
-* WorldGuard
+* [WorldGuard](https://github.com/ItsAZZA/BuildCraftia/wiki/WorldGuard-in-BuildCraftia-Realms)
 
 ### Creative
 * Coming soon!
