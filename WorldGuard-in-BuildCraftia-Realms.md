@@ -1,6 +1,13 @@
 # Introduction
 WorldGuard is a powerful plugin to create manageable regions on your Realm. These regions are powerful tools restricting and allowing players to do certain actions such as building. This Wiki was created to explain you how to use it on our Realms.
 
+**Contents**
+* [Creating a Region](https://github.com/ItsAZZA/BuildCraftia/wiki/WorldGuard-in-BuildCraftia-Realms#creating-a-region)
+* [Managing Regions](https://github.com/ItsAZZA/BuildCraftia/wiki/WorldGuard-in-BuildCraftia-Realms#managing-regions)
+* [Managing Region Members](https://github.com/ItsAZZA/BuildCraftia/wiki/WorldGuard-in-BuildCraftia-Realms#managing-region-members)
+* [Region Flags](https://github.com/ItsAZZA/BuildCraftia/wiki/WorldGuard-in-BuildCraftia-Realms#region-flags)
+* [Region Editor](https://github.com/ItsAZZA/BuildCraftia/wiki/WorldGuard-in-BuildCraftia-Realms#region-editor)
+
 ## Regions
 You can imagine regions just as plots on our Creative server. They are areas, where you can manage different kind of flags and permissions. Flags are like rules for your area: e.g. you can define whether fall damage is enabled or ice is able to melt.
 
@@ -9,8 +16,13 @@ To create a region you need to select an area with WorldEdit. We suggest expandi
 
 Once you have selected the area you want, you can use the command `/rg create <name>`. This will create a region with the name you provided. The name will be used as the region ID later.
 
+### Managing regions
+Once you have created your region, you might want to redefine the region area. You can do this with `/rg redefine <regionID>`. This will take your current selection and set the region area to that.
+
 ### Managing region members
 By default, players who are not added to a region cannot build or WorldEdit in it. You can add a member with `/rg <regionID> addmember <player>` and remove one with `/rg <regionID> removemember <player>`. You can also use the Region Menu in Polarbear.
+
+To delete a region you have created, use `/rg remove <regionID>`. This will remove the region and its settings. It won't remove anything in the world.
 
 ### Region Flags
 Flags?! Coming soon.
