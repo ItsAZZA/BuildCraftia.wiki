@@ -6,7 +6,7 @@ WorldGuard is a powerful plugin to create manageable regions on your Realm. Thes
 * [Managing Regions](https://github.com/ItsAZZA/BuildCraftia/wiki/WorldGuard-in-BuildCraftia-Realms#managing-regions)
 * [Managing Region Members](https://github.com/ItsAZZA/BuildCraftia/wiki/WorldGuard-in-BuildCraftia-Realms#managing-region-members)
 * [Region Flags](https://github.com/ItsAZZA/BuildCraftia/wiki/WorldGuard-in-BuildCraftia-Realms#region-flags)
-* [Region Editor](https://github.com/ItsAZZA/BuildCraftia/wiki/WorldGuard-in-BuildCraftia-Realms#region-editor)
+* [Region Menu](https://github.com/ItsAZZA/BuildCraftia/wiki/WorldGuard-in-BuildCraftia-Realms#region-menu)
 
 ## Regions
 You can imagine regions just as plots on our Creative server. They are areas, where you can manage different kind of flags and permissions. Flags are like rules for your area: e.g. you can define whether fall damage is enabled or ice is able to melt.
