@@ -2,10 +2,11 @@
 WorldGuard is a powerful plugin to create manageable regions on your Realm. These regions are powerful tools restricting and allowing players to do certain actions such as building. This Wiki was created to explain you how to use it on our Realms.
 
 **Contents**
-* [Creating a Region](https://github.com/ItsAZZA/BuildCraftia/wiki/WorldGuard-in-BuildCraftia-Realms#creating-a-region)
-* [Managing Regions](https://github.com/ItsAZZA/BuildCraftia/wiki/WorldGuard-in-BuildCraftia-Realms#managing-regions)
-* [Managing Region Members](https://github.com/ItsAZZA/BuildCraftia/wiki/WorldGuard-in-BuildCraftia-Realms#managing-region-members)
-* [Region Flags](https://github.com/ItsAZZA/BuildCraftia/wiki/WorldGuard-in-BuildCraftia-Realms#region-flags)
+* [Regions](https://github.com/ItsAZZA/BuildCraftia/wiki/WorldGuard-in-BuildCraftia-Realms#regions)
+  * [Creating a Region](https://github.com/ItsAZZA/BuildCraftia/wiki/WorldGuard-in-BuildCraftia-Realms#creating-a-region)
+  * [Managing Regions](https://github.com/ItsAZZA/BuildCraftia/wiki/WorldGuard-in-BuildCraftia-Realms#managing-regions)
+  * [Managing Region Members](https://github.com/ItsAZZA/BuildCraftia/wiki/WorldGuard-in-BuildCraftia-Realms#managing-region-members)
+  * [Region Flags](https://github.com/ItsAZZA/BuildCraftia/wiki/WorldGuard-in-BuildCraftia-Realms#region-flags)
 * [Region Menu](https://github.com/ItsAZZA/BuildCraftia/wiki/WorldGuard-in-BuildCraftia-Realms#region-menu)
 
 ## Regions
