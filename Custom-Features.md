@@ -85,5 +85,5 @@ A handy feature when you're scratching your head trying to figure out what to bu
 # Redstone Lamps
 You can toggle redstone lamps by shift-right-clicking them with an empty hand. This works on plots you own and the plots you are added to.
 
-## Commands
-* `Upcoming feature: Select an area with WorldEdit and toggle all lamps in that area`
+* **Available in**: Creative, Realms
+* **Requirements**: None
