@@ -5,6 +5,7 @@ This Wiki will run you through some of the custom features that exist in BuildCr
 * [Leather Armor Dyer](https://github.com/ItsAZZA/BuildCraftia/wiki/Custom-Features/#leather-armor-dyer)
 * [NoteBlockTuner](https://github.com/ItsAZZA/BuildCraftia/wiki/Custom-Features#noteblocktuner)
 * [What To Build](https://github.com/ItsAZZA/BuildCraftia/wiki/Custom-Features#what-to-build)
+* [Toggleable Redstone Lamps](https://github.com/ItsAZZA/BuildCraftia/wiki/Custom-Features#redstone-lamps)
 
 ***
 
