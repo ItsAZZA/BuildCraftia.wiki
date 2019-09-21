@@ -3,6 +3,7 @@
 * `/realms remove <player>` : Remove a player from your Realm whitelist
 * `/realms icon <icon>`: Change the realm icon shown in the Realms menu
 * `/realms name <name>`: Give a name for your Realm
+* `/realms description <text>` : Give your Realm a description
 * `/realms gui` : Open the Realms Menu
 * `/realms whitelist` : Toggle Realm whitelist on/off
 * `/realms list` : List all Realm members
